@@ -23,7 +23,7 @@ jobs:
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v4
         with:
-          pages: dist
+          path: dist
 
       - name: Deploy
         uses: actions/deploy-pages@v4
